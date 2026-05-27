@@ -1,6 +1,5 @@
 venv/
 .claude/
-artifacts/
 __pycache__/
 *.zip
 creditcard.csv
