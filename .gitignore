@@ -1,0 +1,10 @@
+venv/
+.claude/
+artifacts/
+__pycache__/
+*.zip
+creditcard.csv
+creditcard_copy.csv
+sample.csv
+*.pyc
+.env
